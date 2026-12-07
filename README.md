@@ -387,6 +387,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
 
 ---
+- **[Universal Agent Plugins](https://github.com/777genius/universal-agent-plugins)** – Cross-agent CLI and searchable directory for installing and maintaining Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with portable project lockfiles and Go/TypeScript SDKs.
 
 ## App Builders
 
